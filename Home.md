@@ -67,5 +67,30 @@ So how do you deal with an infinite number of features?
 How do you even store an infinite number of things on the computer **_When your computer is gonna run out of memory_**?
 
 如何在计算机中存储无穷多数量的事物，**因为你的计算机内存可能溢出**？
+***
 
 
+
+
+### UNSUPERVISED LEARNING
+
+Definition: we're **_not_** giving the algorithm **_the right answer_** for the examples in my **_dataset_**. 
+ (本身人也不知道的答案)
+
+### Clustering algorithms 聚类算法
+
+Ex:Google News(Same story , different URLs)   _**<cluster : 簇>**_
+
+like:
+### Cocktail Party Problem Algorithm 鸡尾酒会算法(声音分离) ------>帮你找出数据的结构，然后分离
+
+### #阐述：没有提前告知这个算法有关数据集的正确答案，只是告知其我这里有一堆数据集，我不知道存在什么类型或是什么类型，也不知道这些数据是什么，**但算法能自动地找出这些数据的结构**。
+
+Unsupervised - Learning or clustering is used for a bunch of other applications(“无监督学习或聚类算法在其他领域中也有大量的应用”):
+
+1. **Organize computing clusters    组织计算机集群**
+1. **Social network analysis    社会网络分析**
+1. **Market segmentation    市场细分**
+1. **Astronomical data analysis     天文数据分析**
+
+**#对第三点的解析：对于一个客户数据集，你能否自动地找出不同的市场分割，并自动地将客户分到不同的细分市场，从而能够高效地在不同的细分市场中进行销售。**
