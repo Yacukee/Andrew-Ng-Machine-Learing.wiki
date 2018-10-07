@@ -1,8 +1,10 @@
 Welcome to the Andrew-Ng-Machine-Learning wiki!
 
 Machine Learning Tips:
- -Crew out of work in AI
- -New capability for computers
+ 
+-Crew out of work in AI
+
+-New capability for computers
 
 Examples:
  
