@@ -1,4 +1,5 @@
-Welcome to the Andrew-Ng-Machine-Learning wiki!
+Welcome to the 
+# _**Andrew Ng's Machine-Learning**_ wiki!
 
 Machine Learning Tips:
  
