@@ -8,6 +8,20 @@ Training set of housing prices(Portland,OR)
 * 852                                   178
 * ...                                   ... 
 
+{|border=1
+| Size in feet(x)||Price($) in 1000's(y)
+|-
+| 2104||460
+|-
+| 1416||232
+|-
+| 1534||315
+|-
+| 852||178
+|-
+| ...||...
+|}
+
 Notation:([SYN]symbols  符号)
 1. m = Number of training examples 训练样本的数量
 1. x's = "input" variable / features 输入变量 / 特征
