@@ -8,7 +8,8 @@ Training set of housing prices(Portland,OR)
 * 852                                   178
 * ...                                   ... 
 
-{|border=1
+{|border=1 align=right
+|+'''Training set of housing prices(Portland,OR)'''
 | Size in feet(x)||Price($) in 1000's(y)
 |-
 | 2104||460
@@ -29,7 +30,7 @@ Notation:([SYN]symbols  符号)
 1. (x,y)---> one training example 一个训练样本
 1. (x^(i),y^(i))----> i^th training example 
 
-### 上标(i)只是训练集的一个索引，指的是这个表格中第i行，所以这不是x的i次幂(So this is not x to the power of i , y to the power of i ,refers to the i^th row in this table.) 
+'''上标(i)只是训练集的一个索引，指的是这个表格中第i行，所以这不是x的i次幂(So this is not x to the power of i , y to the power of i ,refers to the i^th row in this table.) '''
 
 TRAINING SET
 
