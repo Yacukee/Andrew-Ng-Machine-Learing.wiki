@@ -34,11 +34,11 @@ Notation:([SYN]symbols  符号)
 
 {|border=1 align=right
 |+'''THE PROCESS OF REPRESENTING H''' 
-| ———————— ||———————''''TRAINING SET''''————————————||
+| ———————— ||''''TRAINING SET''''||
 |-
 | ————————||—————————''''   ↓   ''''——————————————||
 |-
-| ————————||—————''''LEARNING ALGORITHM''''————————————||
+| ————————||''''LEARNING ALGORITHM''''||
 |-
 | ————————||—————————''''   ↓    ''''——————————————||
 |-
