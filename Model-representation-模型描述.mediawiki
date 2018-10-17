@@ -32,12 +32,15 @@ Notation:([SYN]symbols  符号)
 
 '''上标(i)只是训练集的一个索引，指的是这个表格中第i行，所以这不是x的i次幂(So this is not x to the power of i , y to the power of i ,refers to the i^th row in this table.) '''
 
-TRAINING SET
-
-LEARNING ALGORITHM
-
-SIZE OF HOUSE 
-
-H
-
-ESTIMATED PRICE
+{|border=1 align=right
+|+'''THE PROCESS OF REPRESENTING H''' 
+| ——————————||————————————''''TRAINING SET''''————————————||
+|-
+| ——————————||——————————————''''   ↓   ''''——————————————||
+|-
+| ——————————||——————————''''LEARNING ALGORITHM''''————————————||
+|-
+| ——————————||——————————————''''   ↓    ''''——————————————||
+|-
+|  ''''SIZE OF HOUSE'''' ||——————————————'''' H ''''————————————————||''''ESTIMATED PRICE''''
+|}
