@@ -34,13 +34,13 @@ Notation:([SYN]symbols  符号)
 
 {|border=1 align=right
 |+'''THE PROCESS OF REPRESENTING H''' 
-|   what||-||''''TRAINING SET''''||-||what
+|   ||。||''''TRAINING SET''''|| ||
 |-
-|   what||-||''   ↓   ''||-||what
+|   ||。||''   ↓   ''|| ||
 |-
-|   what||-||''LEARNING ALGORITHM''||-||what
+|   ||。||''LEARNING ALGORITHM''|| ||
 |-
-|   what||-||''   ↓    ''||-||what
+|   ||。||''   ↓    ''|| ||
 |-
 |  '''SIZE OF HOUSE'' ||→||''' h '''||→||''ESTIMATED PRICE''
 |}
