@@ -67,3 +67,15 @@ Notation:([SYN]symbols  符号)
 ''J(θ0，θ1)---->cost function''
  Also called the "Squared error function"也称作"平方误差函数"
  Even "the squared error cost function"或"平方误差代价函数"
+
+==Cost Function intuition 关于代价函数的理解==
+*Hypothesis:hθ(x) = θ0+θ1*x /hai'pɔθəsi:z/
+*Parameters: θ0,θ1
+*Cost Functions: J(θ0，θ1) = (1/2m)*∑(m,i=1)[hθ(x^i)-y^i]^2
+ Optimization objective 优化目标
+*Goal: minimize J(θ0，θ1)
+'''With the different choices of the parameters,we end up with different straight line fits
+随着所选参数的不同，我会得到不同的直线'''
+
+ In order to better visualize the cost function J, I'm going to work with a simplified hypothesis function
+ 为了更好地使代价函数可视化，我要使用一个简化的假设函数
