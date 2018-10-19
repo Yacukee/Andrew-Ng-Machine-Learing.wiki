@@ -31,8 +31,8 @@ Notation:([SYN]symbols  符号)
 *4. (x,y)---> one training example 一个训练样本
 *5. (x^(i),y^(i))----> i^th training example 
 
-'''上标(i)只是训练集的一个索引，指的是这个表格中第i行，所以这不是x的i次幂(So this is not x to the power of i , y to the power 
-of i ,refers to the i^th row in this table.) '''
+ 上标(i)只是训练集的一个索引，指的是这个表格中第i行，所以这不是x的i次幂(So this is not x to the power of i , y to the power 
+ of i ,refers to the i^th row in this table.) 
 
 {|border=1 align=right
 |+'''THE PROCESS OF REPRESENTING H''' 
@@ -61,7 +61,8 @@ of i ,refers to the i^th row in this table.) '''
 *'''MINIMIZE===>最小化'''
 -------------------------
 =COST FUNCTIONS 代价函数=
- ''It's probably the most commonly used one for regression problems 可能是解决回归问题最常用的手段了''
+ It's probably the most commonly used one for regression problems 
+ 可能是解决回归问题最常用的手段了
 ==J(θ0，θ1) = (1/2m)*∑(m,i=1)[hθ(x^i)-y^i]^2==
 ''J(θ0，θ1)---->cost function''
  Also called the "Squared error function"也称作"平方误差函数"
